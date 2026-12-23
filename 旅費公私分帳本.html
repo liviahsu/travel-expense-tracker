@@ -1,0 +1,2158 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="旅費分帳本">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#FFFFFF">
+  <title>✈️ 旅費公私分帳本｜專案與國內外版</title>
+  <!-- 動態產生手機桌面捷徑圖示與 Manifest -->
+  <link id="apple-touch-icon-link" rel="apple-touch-icon" href="data:image/png;base64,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">
+  <link id="manifest-link" rel="manifest" href="blob:null/808b9112-3f9f-4eea-8a18-64630a616f20">
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+TC:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #F5F6F8;
+      color: #1E293B;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .card-shadow {
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.left-1\/2{left:50%}.right-1\.5{right:0.375rem}.right-2{right:0.5rem}.top-0{top:0px}.top-4{top:1rem}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}.col-span-2{grid-column:span 2 / span 2}.col-span-5{grid-column:span 5 / span 5}.col-span-7{grid-column:span 7 / span 7}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-10{height:2.5rem}.max-h-\[90vh\]{max-height:90vh}.w-11\/12{width:91.666667%}.w-20{width:5rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-full{width:100%}.w-10{width:2.5rem}.min-w-0{min-width:0px}.max-w-lg{max-width:32rem}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.self-stretch{align-self:stretch}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.rounded-t-3xl{border-top-left-radius:1.5rem;border-top-right-radius:1.5rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-amber-200\/80{border-color:rgb(253 230 138 / 0.8)}.border-blue-100{--tw-border-opacity:1;border-color:rgb(219 234 254 / var(--tw-border-opacity, 1))}.border-blue-100\/80{border-color:rgb(219 234 254 / 0.8)}.border-blue-200{--tw-border-opacity:1;border-color:rgb(191 219 254 / var(--tw-border-opacity, 1))}.border-blue-200\/60{border-color:rgb(191 219 254 / 0.6)}.border-blue-200\/80{border-color:rgb(191 219 254 / 0.8)}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-indigo-100{--tw-border-opacity:1;border-color:rgb(224 231 255 / var(--tw-border-opacity, 1))}.border-indigo-200\/50{border-color:rgb(199 210 254 / 0.5)}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-200\/60{border-color:rgb(226 232 240 / 0.6)}.border-slate-200\/70{border-color:rgb(226 232 240 / 0.7)}.border-slate-200\/80{border-color:rgb(226 232 240 / 0.8)}.border-teal-100{--tw-border-opacity:1;border-color:rgb(204 251 241 / var(--tw-border-opacity, 1))}.border-teal-100\/80{border-color:rgb(204 251 241 / 0.8)}.border-teal-200\/60{border-color:rgb(153 246 228 / 0.6)}.border-teal-200\/80{border-color:rgb(153 246 228 / 0.8)}.bg-amber-200\/80{background-color:rgb(253 230 138 / 0.8)}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-blue-50\/50{background-color:rgb(239 246 255 / 0.5)}.bg-blue-50\/60{background-color:rgb(239 246 255 / 0.6)}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-200\/70{background-color:rgb(226 232 240 / 0.7)}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-slate-900\/50{background-color:rgb(15 23 42 / 0.5)}.bg-teal-50{--tw-bg-opacity:1;background-color:rgb(240 253 250 / var(--tw-bg-opacity, 1))}.bg-teal-50\/60{background-color:rgb(240 253 250 / 0.6)}.bg-teal-600{--tw-bg-opacity:1;background-color:rgb(13 148 136 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/80{background-color:rgb(255 255 255 / 0.8)}.bg-white\/90{background-color:rgb(255 255 255 / 0.9)}.bg-blue-100{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.bg-blue-50\/70{background-color:rgb(239 246 255 / 0.7)}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-indigo-50{--tw-gradient-from:#eef2ff var(--tw-gradient-from-position);--tw-gradient-to:rgb(238 242 255 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-blue-50{--tw-gradient-to:rgb(239 246 255 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #eff6ff var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-teal-50{--tw-gradient-to:#f0fdfa var(--tw-gradient-to-position)}.p-0{padding:0px}.p-0\.5{padding:0.125rem}.p-1{padding:0.25rem}.p-1\.5{padding:0.375rem}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.pb-1{padding-bottom:0.25rem}.pb-20{padding-bottom:5rem}.pb-3{padding-bottom:0.75rem}.pl-3{padding-left:0.75rem}.pr-20{padding-right:5rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.pt-3{padding-top:0.75rem}.pt-4{padding-top:1rem}.text-right{text-align:right}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15 / var(--tw-text-opacity, 1))}.text-amber-950{--tw-text-opacity:1;color:rgb(69 26 3 / var(--tw-text-opacity, 1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216 / var(--tw-text-opacity, 1))}.text-blue-900{--tw-text-opacity:1;color:rgb(30 58 138 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity, 1))}.text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202 / var(--tw-text-opacity, 1))}.text-indigo-700\/80{color:rgb(67 56 202 / 0.8)}.text-indigo-900{--tw-text-opacity:1;color:rgb(49 46 129 / var(--tw-text-opacity, 1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-teal-600{--tw-text-opacity:1;color:rgb(13 148 136 / var(--tw-text-opacity, 1))}.text-teal-800{--tw-text-opacity:1;color:rgb(17 94 89 / var(--tw-text-opacity, 1))}.text-teal-900{--tw-text-opacity:1;color:rgb(19 78 74 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-blue-600\/20{--tw-shadow-color:rgb(37 99 235 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:bg-amber-300:hover{--tw-bg-opacity:1;background-color:rgb(252 211 77 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-100:hover{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-700:hover{--tw-bg-opacity:1;background-color:rgb(29 78 216 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-700:hover{--tw-bg-opacity:1;background-color:rgb(67 56 202 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-100:hover{--tw-bg-opacity:1;background-color:rgb(255 228 230 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-900:hover{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.hover\:text-indigo-950:hover{--tw-text-opacity:1;color:rgb(30 27 75 / var(--tw-text-opacity, 1))}.hover\:text-slate-600:hover{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.hover\:text-slate-700:hover{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.hover\:text-slate-900:hover{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.focus\:border-blue-500:focus{--tw-border-opacity:1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-0:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(0px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.active\:scale-\[0\.99\]:active{--tw-scale-x:0.99;--tw-scale-y:0.99;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width: 640px){.sm\:items-center{align-items:center}.sm\:rounded-3xl{border-radius:1.5rem}.sm\:p-4{padding:1rem}}</style></head>
+<body class="pb-20">
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="fixed top-4 left-1/2 -translate-x-1/2 z-50 flex flex-col gap-2 w-11/12 max-w-sm pointer-events-none"></div>
+
+  <!-- Top Sticky Header -->
+  <header class="sticky top-0 z-30 bg-white/90 backdrop-blur-md border-b border-slate-200/80 px-4 py-3">
+    <div class="max-w-lg mx-auto flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="text-xl">✈️</span>
+        <div>
+          <h1 class="text-base font-bold tracking-tight text-slate-800 leading-tight">旅費公私分帳本</h1>
+          <p class="text-[11px] text-slate-400" id="header-subtitle">專案報帳 × 國內外旅遊分帳</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <!-- Currency Display Toggle -->
+        <button id="btn-toggle-display-currency" onclick="toggleDisplayCurrency()" class="flex items-center gap-1 bg-slate-100 hover:bg-slate-200 active:scale-95 transition px-3 py-1.5 rounded-full text-xs font-semibold text-slate-700">
+          <span id="display-currency-label">顯示: NT$ 台幣</span>
+          <svg class="w-3.5 h-3.5 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path></svg>
+        </button>
+
+        <!-- Add to Home Screen Guide Button -->
+        <button onclick="openInstallModal()" aria-label="加入手機桌面" title="釘選至手機桌面" class="p-2 rounded-full bg-blue-50 hover:bg-blue-100 active:scale-95 transition text-blue-600">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+        </button>
+
+        <!-- Settings Button -->
+        <button onclick="openSettingsModal()" aria-label="設定" class="p-2 rounded-full bg-slate-100 hover:bg-slate-200 active:scale-95 transition text-slate-700">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="max-w-lg mx-auto px-4 pt-4 space-y-4">
+
+    <!-- Demo Banner (Shown if sample data exists) -->
+    <div id="demo-banner" class="hidden bg-amber-50 border border-amber-200/80 rounded-2xl px-3.5 py-2.5 flex items-center justify-between gap-2">
+      <div class="text-xs text-amber-800">
+        <span class="font-semibold">💡 目前顯示範例資料</span>，方便你體驗專案報帳與分帳計算。
+      </div>
+      <button onclick="clearAllData(true)" class="shrink-0 text-xs font-semibold bg-amber-200/80 hover:bg-amber-300 text-amber-900 px-2.5 py-1 rounded-xl transition">
+        清空範例
+      </button>
+    </div>
+
+    <!-- Section 1: Summary Dashboard -->
+    <section class="grid grid-cols-2 gap-3">
+      <!-- Business Total Card -->
+      <div class="bg-white rounded-2xl p-3.5 card-shadow border border-blue-100/80 relative overflow-hidden">
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-xs font-semibold text-blue-600 bg-blue-50 px-2 py-0.5 rounded-lg">🏢 出差可報帳</span>
+        </div>
+        <div class="text-xl font-bold text-slate-800 tracking-tight mt-1" id="dash-business-main">NT$ 23,209</div>
+        <div class="text-[11px] text-slate-400 mt-0.5" id="dash-business-sub">約 ¥ 107,949</div>
+      </div>
+
+      <!-- Personal Total Card -->
+      <div class="bg-white rounded-2xl p-3.5 card-shadow border border-teal-100/80 relative overflow-hidden">
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-xs font-semibold text-teal-600 bg-teal-50 px-2 py-0.5 rounded-lg">🧳 個人實際花費</span>
+        </div>
+        <div class="text-xl font-bold text-slate-800 tracking-tight mt-1" id="dash-personal-main">NT$ 0</div>
+        <div class="text-[11px] text-slate-400 mt-0.5" id="dash-personal-sub">約 ¥ 0</div>
+      </div>
+
+      <!-- Colleague Settlement Card (Full Width) -->
+      <div class="col-span-2 bg-white rounded-2xl p-3.5 card-shadow border border-slate-200/60">
+        <div class="flex items-center justify-between mb-2">
+          <span class="text-xs font-bold text-slate-700 flex items-center gap-1.5">
+            <span>🤝 同事分帳結算</span>
+            <span class="text-[11px] font-normal text-slate-400">(自動互抵代墊款)</span>
+          </span>
+        </div>
+        <div id="dash-settlement-list" class="flex flex-wrap gap-2"><span class="text-xs text-slate-400">目前沒有待結算的代墊款項 🎉</span></div>
+      </div>
+    </section>
+
+    <!-- Section 2: Quick Expense Form -->
+    <section class="bg-white rounded-2xl p-4 card-shadow border border-slate-200/60 space-y-4" id="expense-form-card">
+      <div class="flex items-center justify-between">
+        <h2 class="text-sm font-bold text-slate-800" id="form-title">✍️ 新增一筆消費</h2>
+        <button id="btn-cancel-edit" onclick="resetForm()" class="hidden text-xs text-slate-500 hover:text-slate-700 underline">取消編輯</button>
+      </div>
+
+      <!-- Domestic vs Overseas Toggle (Prominent Top Switch) -->
+      <div class="grid grid-cols-2 gap-2 p-1 bg-slate-100 rounded-xl border border-slate-200/60">
+        <button type="button" id="region-btn-domestic" onclick="setRegionMode('domestic')" class="py-2 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 bg-emerald-600 text-white shadow-sm">
+          <span>🇹🇼 國內 (純台幣)</span>
+        </button>
+        <button type="button" id="region-btn-overseas" onclick="setRegionMode('overseas')" class="py-2 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900">
+          <span>✈️ 國外 (自動換算)</span>
+        </button>
+      </div>
+
+      <!-- AI Receipt Scanner Bar -->
+      <div class="bg-gradient-to-r from-indigo-50 via-blue-50 to-teal-50 border border-indigo-100 rounded-xl p-3">
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex-1">
+            <div class="text-xs font-bold text-indigo-900 flex items-center gap-1">
+              <span>📷 AI 拍收據自動填表</span>
+              <span id="ai-status-badge" class="text-[10px] font-medium px-1.5 py-0.5 rounded bg-white/80 text-indigo-600">未設 Key</span>
+            </div>
+            <p class="text-[11px] text-indigo-700/80 mt-0.5">拍照或選取發票，自動辨識日期、品名、分類與金額</p>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <input type="file" id="receipt-file-input" accept="image/*" class="hidden" onchange="handleReceiptUpload(event)">
+            <button type="button" onclick="triggerReceiptInput()" id="btn-scan-receipt" class="bg-indigo-600 hover:bg-indigo-700 active:scale-95 transition text-white text-xs font-semibold px-3 py-2 rounded-xl shadow-sm flex items-center gap-1.5">
+              <span id="scan-btn-text">拍照 / 選圖</span>
+            </button>
+          </div>
+        </div>
+        <div id="ai-demo-hint" class="mt-2 pt-2 border-t border-indigo-200/50 flex items-center justify-between text-[11px] text-indigo-700">
+          <span>尚未設定 Gemini API Key？可先試用體驗：</span>
+          <button type="button" onclick="simulateReceiptScan()" class="font-semibold underline hover:text-indigo-950">✨ 試用模擬辨識</button>
+        </div>
+      </div>
+
+      <!-- Expense Type Segmented Control -->
+      <div>
+        <div class="grid grid-cols-2 gap-2 p-1 bg-slate-100 rounded-xl">
+          <button type="button" id="type-btn-business" onclick="setExpenseType('business')" class="py-2 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 bg-blue-600 text-white shadow-sm">
+            <span>🏢 出差公費</span>
+          </button>
+          <button type="button" id="type-btn-personal" onclick="setExpenseType('personal')" class="py-2 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900">
+            <span>🧳 個人旅遊</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Project Name Tagging (For Business Reimbursement & Organization) -->
+      <div id="project-input-box" class="bg-blue-50/70 border border-blue-200/80 rounded-xl p-3 space-y-2">
+        <div class="flex items-center justify-between">
+          <label for="input-project-select" class="text-[11px] font-bold text-blue-900 flex items-center gap-1">
+            <span>📁 專案名稱</span>
+            <span id="project-required-hint" class="text-[10px] font-medium text-blue-600">(出差報帳建議選擇)</span>
+          </label>
+          <button type="button" onclick="clearProjectSelection()" class="text-[10px] text-slate-400 hover:text-slate-600">清除</button>
+        </div>
+        <select id="input-project-select" onchange="handleProjectSelectChange(this.value)" class="w-full bg-white border border-blue-200/80 rounded-xl px-3 py-2 text-xs font-semibold text-slate-800 focus:outline-none focus:border-blue-500"><option value="">-- 請選擇專案（選填） --</option><option value="新北道路研究計畫">📁 新北道路研究計畫</option><option value="115新竹人行道">📁 115新竹人行道</option><option value="115新北人行道">📁 115新北人行道</option><option value="115花蓮人行道">📁 115花蓮人行道</option><option value="115-116管挖">📁 115-116管挖</option><option value="__CUSTOM__">✏️ 手動輸入其他專案...</option></select>
+        <input type="text" id="input-project" placeholder="請輸入自訂專案名稱..." class="hidden w-full bg-white border border-blue-200/80 rounded-xl px-3 py-2 text-xs font-semibold text-slate-800 focus:outline-none focus:border-blue-500">
+      </div>
+
+      <!-- Date & Item Name -->
+      <div class="grid grid-cols-12 gap-2.5">
+        <div class="col-span-5">
+          <label class="block text-[11px] font-semibold text-slate-500 mb-1">消費日期</label>
+          <input type="date" id="input-date" onchange="handleDateOrCurrencyChange()" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-2.5 py-2 text-xs font-medium text-slate-800 focus:outline-none focus:border-blue-500">
+        </div>
+        <div class="col-span-7">
+          <label class="block text-[11px] font-semibold text-slate-500 mb-1">項目名稱</label>
+          <input type="text" id="input-title" placeholder="例如：高鐵車票、報告書裝訂印刷" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs font-medium text-slate-800 focus:outline-none focus:border-blue-500">
+        </div>
+      </div>
+
+      <!-- Category Pills (8 Categories including 印刷 & 雜支) -->
+      <div>
+        <label class="block text-[11px] font-semibold text-slate-500 mb-1.5">消費分類</label>
+        <div class="flex gap-1.5 overflow-x-auto no-scrollbar pb-1" id="category-pills">
+          <button type="button" onclick="selectCategory('餐飲')" class="shrink-0 px-3 py-1.5 rounded-xl text-xs font-semibold transition flex items-center gap-1 bg-slate-100 text-slate-600 hover:bg-slate-200">
+            <span>🍜</span>
+            <span>餐飲</span>
+          </button>
+        
+          <button type="button" onclick="selectCategory('交通')" class="shrink-0 px-3 py-1.5 rounded-xl text-xs font-semibold transition flex items-center gap-1 bg-slate-800 text-white shadow-xs">
+            <span>🚄</span>
+            <span>交通</span>
+          </button>
+        
+          <button type="button" onclick="selectCategory('住宿')" class="shrink-0 px-3 py-1.5 rounded-xl text-xs font-semibold transition flex items-center gap-1 bg-slate-100 text-slate-600 hover:bg-slate-200">
+            <span>🏨</span>
+            <span>住宿</span>
+          </button>
+        
+          <button type="button" onclick="selectCategory('印刷')" class="shrink-0 px-3 py-1.5 rounded-xl text-xs font-semibold transition flex items-center gap-1 bg-slate-100 text-slate-600 hover:bg-slate-200">
+            <span>🖨️</span>
+            <span>印刷</span>
+          </button>
+        
+          <button type="button" onclick="selectCategory('雜支')" class="shrink-0 px-3 py-1.5 rounded-xl text-xs font-semibold transition flex items-center gap-1 bg-slate-100 text-slate-600 hover:bg-slate-200">
+            <span>📎</span>
+            <span>雜支</span>
+          </button>
+        
+          <button type="button" onclick="selectCategory('購物')" class="shrink-0 px-3 py-1.5 rounded-xl text-xs font-semibold transition flex items-center gap-1 bg-slate-100 text-slate-600 hover:bg-slate-200">
+            <span>🛍️</span>
+            <span>購物</span>
+          </button>
+        
+          <button type="button" onclick="selectCategory('票券')" class="shrink-0 px-3 py-1.5 rounded-xl text-xs font-semibold transition flex items-center gap-1 bg-slate-100 text-slate-600 hover:bg-slate-200">
+            <span>🎟️</span>
+            <span>票券</span>
+          </button>
+        
+          <button type="button" onclick="selectCategory('其他')" class="shrink-0 px-3 py-1.5 rounded-xl text-xs font-semibold transition flex items-center gap-1 bg-slate-100 text-slate-600 hover:bg-slate-200">
+            <span>📦</span>
+            <span>其他</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Amount, Currency, Payment Method & Rate -->
+      <div class="bg-slate-50 rounded-xl p-3 border border-slate-200/70 space-y-3">
+        <div class="grid grid-cols-12 gap-2">
+          <div class="col-span-7">
+            <label class="block text-[11px] font-semibold text-slate-500 mb-1">消費金額</label>
+            <div class="relative flex items-center">
+              <input type="number" inputmode="decimal" id="input-amount" oninput="updateLiveCalculation()" placeholder="0" class="w-full bg-white border border-slate-200 rounded-xl pl-3 pr-20 py-2 text-base font-bold text-slate-800 focus:outline-none focus:border-blue-500">
+              <span id="domestic-currency-badge" class="absolute right-2 bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold rounded-lg px-2 py-1">TWD $</span>
+              <select id="input-currency" onchange="handleDateOrCurrencyChange()" class="hidden absolute right-1.5 bg-slate-100 text-slate-700 text-xs font-bold rounded-lg px-2 py-1 focus:outline-none">
+                <option value="FOREIGN">JPY ¥</option>
+                <option value="TWD">TWD $</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="col-span-5">
+            <label class="block text-[11px] font-semibold text-slate-500 mb-1">付款方式</label>
+            <div class="grid grid-cols-2 gap-1 bg-slate-200/70 p-1 rounded-xl">
+              <button type="button" id="pay-btn-card" onclick="setPaymentMethod('card')" class="py-1.5 rounded-lg text-[11px] font-bold bg-white text-slate-800 shadow-sm transition">💳 刷卡</button>
+              <button type="button" id="pay-btn-cash" onclick="setPaymentMethod('cash')" class="py-1.5 rounded-lg text-[11px] font-bold text-slate-500 transition">💵 現金</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Exchange Rate Row (Completely hidden when Domestic / TWD is selected) -->
+        <div id="exchange-rate-box" class="hidden pt-2 border-t border-slate-200/80 space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-1.5">
+              <span class="text-[11px] font-semibold text-slate-600" id="rate-label">刷卡日匯率:</span>
+              <input type="number" step="0.0001" id="input-rate" oninput="updateLiveCalculation()" class="w-20 bg-white border border-slate-200 rounded-lg px-2 py-1 text-xs font-bold text-slate-800 focus:outline-none focus:border-blue-500">
+              <button type="button" onclick="fetchHistoricalRate(true)" id="btn-fetch-rate" title="重新抓取該日匯率" class="p-1.5 bg-white border border-slate-200 hover:bg-slate-100 rounded-lg text-slate-600 active:scale-95 transition">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+              </button>
+            </div>
+
+            <label id="fee-checkbox-label" class="flex items-center gap-1 text-[11px] font-medium text-slate-600 cursor-pointer select-none">
+              <input type="checkbox" id="input-include-fee" checked="" onchange="updateLiveCalculation()" class="rounded text-blue-600 focus:ring-0">
+              <span>含 <span id="fee-percent-display">1.5</span>% 手續費</span>
+            </label>
+          </div>
+
+          <div class="flex items-center justify-between text-xs bg-white px-2.5 py-1.5 rounded-lg border border-slate-200/60">
+            <span class="text-slate-500" id="rate-source-hint">自動帶入該日匯率</span>
+            <span class="font-bold text-slate-800">折合台幣：<span id="live-twd-preview" class="text-blue-600">NT$ 0</span></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Business Options vs Personal Splitting Options -->
+      <!-- Case 1: Business Mode -->
+      <div id="business-options-box" class="bg-blue-50/60 border border-blue-100 rounded-xl p-3 space-y-2.5">
+        <div class="flex items-center justify-between">
+          <label class="flex items-center gap-2 text-xs font-semibold text-blue-900 cursor-pointer">
+            <input type="checkbox" id="input-has-receipt" checked="" class="w-4 h-4 rounded text-blue-600 focus:ring-0">
+            <span>🧾 已取得收據 / 統編單據</span>
+          </label>
+
+          <label class="flex items-center gap-1.5 text-[11px] text-slate-600 cursor-pointer">
+            <input type="checkbox" id="input-biz-colleague-paid" onchange="toggleBizColleaguePaid()" class="rounded text-blue-600 focus:ring-0">
+            <span>同事先幫我墊付?</span>
+          </label>
+        </div>
+
+        <div id="biz-payer-select-box" class="hidden pt-2 border-t border-blue-200/60 flex items-center justify-between">
+          <span class="text-xs text-blue-900 font-medium">是哪位同事先墊的？</span>
+          <select id="input-biz-payer" class="bg-white border border-blue-200 rounded-lg px-2.5 py-1 text-xs font-bold text-slate-800"></select>
+        </div>
+      </div>
+
+      <!-- Case 2: Personal Splitting Mode -->
+      <div id="personal-options-box" class="hidden bg-teal-50/60 border border-teal-100 rounded-xl p-3 space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold text-teal-900">💰 誰先付錢的？</span>
+          <div id="payer-pills" class="flex flex-wrap gap-1.5">
+          <button type="button" onclick="selectPayer('我')" class="px-2.5 py-1 rounded-lg text-xs font-bold transition bg-teal-600 text-white shadow-xs">我</button>
+        
+          <button type="button" onclick="selectPayer('同事A')" class="px-2.5 py-1 rounded-lg text-xs font-bold transition bg-white text-slate-600 border border-teal-200/80">同事A</button>
+        
+          <button type="button" onclick="selectPayer('同事B')" class="px-2.5 py-1 rounded-lg text-xs font-bold transition bg-white text-slate-600 border border-teal-200/80">同事B</button>
+        
+          <button type="button" onclick="selectPayer('鴨霸')" class="px-2.5 py-1 rounded-lg text-xs font-bold transition bg-white text-slate-600 border border-teal-200/80">鴨霸</button>
+        
+          <button type="button" onclick="selectPayer('徐胖')" class="px-2.5 py-1 rounded-lg text-xs font-bold transition bg-white text-slate-600 border border-teal-200/80">徐胖</button>
+        </div>
+        </div>
+
+        <div class="pt-2 border-t border-teal-200/60 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold text-teal-900">👥 分攤給誰？</span>
+            <div class="flex bg-white rounded-lg p-0.5 border border-teal-200/80 text-[11px] font-semibold">
+              <button type="button" id="split-mode-equal" onclick="setSplitMode('equal')" class="px-2 py-0.5 rounded-md bg-teal-600 text-white transition">均分</button>
+              <button type="button" id="split-mode-custom" onclick="setSplitMode('custom')" class="px-2 py-0.5 rounded-md text-slate-600 transition">自訂金額</button>
+            </div>
+          </div>
+
+          <div id="split-participants-list" class="space-y-1.5">
+          <div class="flex items-center justify-between bg-white px-2.5 py-1.5 rounded-lg border border-teal-100">
+            <label class="flex items-center gap-2 text-xs font-semibold text-slate-700 cursor-pointer flex-1">
+              <input type="checkbox" checked="" onchange="toggleParticipant('我')" class="rounded text-teal-600 focus:ring-0">
+              <span>我</span>
+            </label>
+            <span class="text-[11px] text-slate-400" id="equal-share-我">均分</span>
+          </div>
+        
+          <div class="flex items-center justify-between bg-white px-2.5 py-1.5 rounded-lg border border-teal-100">
+            <label class="flex items-center gap-2 text-xs font-semibold text-slate-700 cursor-pointer flex-1">
+              <input type="checkbox" checked="" onchange="toggleParticipant('同事A')" class="rounded text-teal-600 focus:ring-0">
+              <span>同事A</span>
+            </label>
+            <span class="text-[11px] text-slate-400" id="equal-share-同事A">均分</span>
+          </div>
+        
+          <div class="flex items-center justify-between bg-white px-2.5 py-1.5 rounded-lg border border-teal-100">
+            <label class="flex items-center gap-2 text-xs font-semibold text-slate-700 cursor-pointer flex-1">
+              <input type="checkbox" checked="" onchange="toggleParticipant('同事B')" class="rounded text-teal-600 focus:ring-0">
+              <span>同事B</span>
+            </label>
+            <span class="text-[11px] text-slate-400" id="equal-share-同事B">均分</span>
+          </div>
+        
+          <div class="flex items-center justify-between bg-white px-2.5 py-1.5 rounded-lg border border-teal-100">
+            <label class="flex items-center gap-2 text-xs font-semibold text-slate-700 cursor-pointer flex-1">
+              <input type="checkbox" onchange="toggleParticipant('鴨霸')" class="rounded text-teal-600 focus:ring-0">
+              <span>鴨霸</span>
+            </label>
+            <span class="text-[11px] text-slate-400" id="equal-share-鴨霸">不分攤</span>
+          </div>
+        
+          <div class="flex items-center justify-between bg-white px-2.5 py-1.5 rounded-lg border border-teal-100">
+            <label class="flex items-center gap-2 text-xs font-semibold text-slate-700 cursor-pointer flex-1">
+              <input type="checkbox" onchange="toggleParticipant('徐胖')" class="rounded text-teal-600 focus:ring-0">
+              <span>徐胖</span>
+            </label>
+            <span class="text-[11px] text-slate-400" id="equal-share-徐胖">不分攤</span>
+          </div>
+        </div>
+
+          <div id="split-preview-bar" class="text-[11px] text-teal-800 bg-white/80 px-2.5 py-1.5 rounded-lg flex items-center justify-between">
+            <span>每人均分約：</span>
+            <span class="font-bold" id="split-per-person-text">NT$ 0</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Note Input -->
+      <div>
+        <input type="text" id="input-note" placeholder="備註說明（選填，例如：統編已開、幫同事買的伴手禮）" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs text-slate-700 focus:outline-none focus:border-blue-500">
+      </div>
+
+      <!-- Submit Button -->
+      <button type="button" onclick="saveExpense()" id="btn-submit-expense" class="w-full py-3 rounded-xl bg-blue-600 hover:bg-blue-700 active:scale-[0.99] transition text-white font-bold text-sm shadow-md shadow-blue-600/20 flex items-center justify-center gap-1.5">
+        <span>➕ 新增這筆記帳</span>
+      </button>
+    </section>
+
+    <!-- Section 3: Expense History List -->
+    <section class="space-y-3 pt-1">
+      <div class="flex items-center justify-between">
+        <h2 class="text-sm font-bold text-slate-800">📋 消費明細紀錄</h2>
+        <span class="text-xs text-slate-400" id="list-count-label">共 2 筆</span>
+      </div>
+
+      <!-- Project Filter Bar & Subtotal Summary -->
+      <div class="bg-white rounded-2xl p-3 card-shadow border border-slate-200/60 space-y-2">
+        <div class="flex items-center gap-2">
+          <label for="project-filter-select" class="text-xs font-bold text-slate-600 shrink-0">📁 專案篩選：</label>
+          <select id="project-filter-select" onchange="setProjectFilter(this.value)" class="flex-1 bg-slate-50 border border-slate-200 rounded-xl px-2.5 py-1.5 text-xs font-semibold text-slate-800 focus:outline-none focus:border-blue-500"><option value="ALL">全部專案（含未指定）</option><option value="UNASSIGNED">未指定專案</option><option value="新北道路研究計畫">📁 新北道路研究計畫</option><option value="115新竹人行道">📁 115新竹人行道</option><option value="115新北人行道">📁 115新北人行道</option><option value="115花蓮人行道">📁 115花蓮人行道</option><option value="115-116管挖">📁 115-116管挖</option></select>
+        </div>
+
+        <!-- Project Subtotal Pill (Shown when a specific project is selected) -->
+        <div id="project-subtotal-bar" class="hidden pt-2 border-t border-slate-100 flex items-center justify-between text-xs">
+          <span class="text-slate-600 font-medium">該專案出差可報帳小計：</span>
+          <span class="font-bold text-blue-700 bg-blue-50 px-2.5 py-1 rounded-lg" id="project-subtotal-amount">NT$ 0</span>
+        </div>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="flex gap-1.5 overflow-x-auto no-scrollbar" id="filter-tabs">
+        <button onclick="setFilter('all')" data-filter="all" class="filter-tab shrink-0 px-3 py-1.5 rounded-full text-xs font-bold bg-slate-800 text-white transition">全部</button>
+        <button onclick="setFilter('business')" data-filter="business" class="filter-tab shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold bg-white text-slate-600 border border-slate-200 transition">🏢 出差報帳</button>
+        <button onclick="setFilter('personal')" data-filter="personal" class="filter-tab shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold bg-white text-slate-600 border border-slate-200 transition">🧳 個人旅遊</button>
+        <button onclick="setFilter('split')" data-filter="split" class="filter-tab shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold bg-white text-slate-600 border border-slate-200 transition">🤝 含代墊分帳</button>
+      </div>
+
+      <!-- List Container -->
+      <div id="expense-list-container" class="space-y-2.5">
+          <div class="bg-white rounded-2xl p-3.5 card-shadow border border-slate-200/60 flex items-start justify-between gap-3">
+            <div class="flex items-start gap-3 min-w-0">
+              <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center text-lg shrink-0">
+                🏨
+              </div>
+              <div class="min-w-0">
+                <div class="flex items-center gap-1.5 flex-wrap">
+                  <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-blue-100 text-blue-700">
+                    🏢 出差
+                  </span>
+                  <span class="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700">🇹🇼 國內</span>
+                  
+                  
+                  <span class="text-[11px] text-slate-400">2027-01-10</span>
+                </div>
+                <h3 class="text-sm font-bold text-slate-800 truncate mt-1">新驛</h3>
+                <p class="text-[11px] text-slate-500 mt-0.5">由我統一報帳</p>
+                
+              </div>
+            </div>
+
+            <div class="text-right shrink-0 flex flex-col items-end justify-between self-stretch">
+              <div>
+                <div class="text-sm font-bold text-slate-800">NT$ 3,051</div>
+                <div class="text-[10px] text-slate-400">🇹🇼 國內台幣</div>
+              </div>
+              <div class="flex items-center gap-1 mt-2">
+                <button onclick="editExpense('exp-1796782245394')" class="p-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-600 text-xs transition" title="編輯">✏️</button>
+                <button onclick="deleteExpense('exp-1796782245394')" class="p-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-600 text-xs transition" title="刪除">🗑️</button>
+              </div>
+            </div>
+          </div>
+        
+          <div class="bg-white rounded-2xl p-3.5 card-shadow border border-slate-200/60 flex items-start justify-between gap-3">
+            <div class="flex items-start gap-3 min-w-0">
+              <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center text-lg shrink-0">
+                🚄
+              </div>
+              <div class="min-w-0">
+                <div class="flex items-center gap-1.5 flex-wrap">
+                  <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-blue-100 text-blue-700">
+                    🏢 出差
+                  </span>
+                  <span class="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700">🇹🇼 國內</span>
+                  
+                  <span class="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-slate-100 text-slate-600">🧾 已拿收據</span>
+                  <span class="text-[11px] text-slate-400">2026-11-23</span>
+                </div>
+                <h3 class="text-sm font-bold text-slate-800 truncate mt-1">機票</h3>
+                <p class="text-[11px] text-slate-500 mt-0.5">由我統一報帳</p>
+                <p class="text-[11px] text-slate-400 mt-0.5 truncate">📝 提供刷卡明細</p>
+              </div>
+            </div>
+
+            <div class="text-right shrink-0 flex flex-col items-end justify-between self-stretch">
+              <div>
+                <div class="text-sm font-bold text-slate-800">NT$ 20,158</div>
+                <div class="text-[10px] text-slate-400">🇹🇼 國內台幣</div>
+              </div>
+              <div class="flex items-center gap-1 mt-2">
+                <button onclick="editExpense('exp-1796782196815')" class="p-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-600 text-xs transition" title="編輯">✏️</button>
+                <button onclick="deleteExpense('exp-1796782196815')" class="p-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-600 text-xs transition" title="刪除">🗑️</button>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+
+  </main>
+
+  <!-- Settings & Data Export Modal -->
+  <div id="settings-modal" class="hidden fixed inset-0 z-40 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-white w-full max-w-lg rounded-t-3xl sm:rounded-3xl max-h-[90vh] overflow-y-auto p-5 space-y-5 shadow-2xl">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <h3 class="text-base font-bold text-slate-800">⚙️ 偏好設定與報表匯出</h3>
+        <button onclick="closeSettingsModal()" class="p-1.5 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
+
+      <!-- Currency & Rate Settings -->
+      <div class="space-y-3">
+        <h4 class="text-xs font-bold text-slate-500 uppercase tracking-wider">1. 國外幣別與預設匯率</h4>
+        <div class="grid grid-cols-3 gap-2.5">
+          <div>
+            <label class="block text-[11px] font-semibold text-slate-600 mb-1">旅遊外幣</label>
+            <select id="set-foreign-currency" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-2.5 py-2 text-xs font-bold text-slate-800">
+              <option value="JPY">JPY 日幣 (¥)</option>
+              <option value="KRW">KRW 韓元 (₩)</option>
+              <option value="USD">USD 美元 ($)</option>
+              <option value="EUR">EUR 歐元 (€)</option>
+              <option value="THB">THB 泰銖 (฿)</option>
+              <option value="SGD">SGD 新幣 (S$)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-[11px] font-semibold text-slate-600 mb-1">現金/備用匯率</label>
+            <input type="number" step="0.0001" id="set-cash-rate" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-2.5 py-2 text-xs font-bold text-slate-800">
+          </div>
+          <div>
+            <label class="block text-[11px] font-semibold text-slate-600 mb-1">刷卡手續費 %</label>
+            <input type="number" step="0.1" id="set-card-fee" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-2.5 py-2 text-xs font-bold text-slate-800">
+          </div>
+        </div>
+      </div>
+
+      <!-- Default Projects Manager -->
+      <div class="space-y-2.5">
+        <h4 class="text-xs font-bold text-slate-500 uppercase tracking-wider">2. 常用出差專案清單</h4>
+        <div class="flex flex-wrap gap-1.5" id="settings-projects-list"></div>
+        <div class="flex gap-2">
+          <input type="text" id="new-project-name" placeholder="輸入專案名稱（例如：115新竹人行道）" class="flex-1 bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs text-slate-800 focus:outline-none focus:border-blue-500">
+          <button type="button" onclick="addDefaultProject()" class="bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold px-3.5 py-2 rounded-xl transition">新增</button>
+        </div>
+      </div>
+
+      <!-- Companions Manager -->
+      <div class="space-y-2.5">
+        <h4 class="text-xs font-bold text-slate-500 uppercase tracking-wider">3. 同行分帳人員名單</h4>
+        <div class="flex flex-wrap gap-1.5" id="settings-companions-list"></div>
+        <div class="flex gap-2">
+          <input type="text" id="new-companion-name" placeholder="輸入同事名字（例如：小美）" class="flex-1 bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs text-slate-800 focus:outline-none focus:border-blue-500">
+          <button type="button" onclick="addCompanion()" class="bg-slate-800 hover:bg-slate-900 text-white text-xs font-semibold px-3.5 py-2 rounded-xl transition">新增</button>
+        </div>
+      </div>
+
+      <!-- Gemini API Key for Receipt Scanning -->
+      <div class="space-y-2">
+        <h4 class="text-xs font-bold text-slate-500 uppercase tracking-wider">4. AI 收據辨識設定 (選填)</h4>
+        <input type="password" id="set-gemini-key" placeholder="貼上你的 Google Gemini API Key (AIzaSy...)" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs text-slate-800 focus:outline-none focus:border-blue-500">
+        <p class="text-[11px] text-slate-400 leading-relaxed">
+          Key 僅儲存在你自己的瀏覽器中，不會上傳至任何伺服器。設定後即可拍照自動辨識收據。
+        </p>
+      </div>
+
+      <button type="button" onclick="saveSettings()" class="w-full py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs shadow-sm transition">
+        儲存設定
+      </button>
+
+      <!-- Export & Backup -->
+      <div class="pt-3 border-t border-slate-100 space-y-2.5">
+        <h4 class="text-xs font-bold text-slate-500 uppercase tracking-wider">5. 報帳匯出與資料備份</h4>
+        <div class="grid grid-cols-2 gap-2">
+          <button type="button" onclick="exportCSV()" class="py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition">
+            <span>📥 匯出 Excel (CSV)</span>
+          </button>
+          <button type="button" onclick="exportJSON()" class="py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs flex items-center justify-center gap-1.5 transition">
+            <span>💾 下載備份檔</span>
+          </button>
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <label class="py-2 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs flex items-center justify-center gap-1.5 cursor-pointer transition">
+            <span>📂 還原備份檔</span>
+            <input type="file" accept=".json" class="hidden" onchange="importJSON(event)">
+          </label>
+          <button type="button" onclick="clearAllData(false)" class="py-2 px-3 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-600 font-semibold text-xs flex items-center justify-center gap-1.5 transition">
+            <span>🗑️ 清空所有資料</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add to Home Screen Modal -->
+  <div id="install-modal" class="fixed inset-0 z-40 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-white w-full max-w-lg rounded-t-3xl sm:rounded-3xl p-5 space-y-4 shadow-2xl">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <h3 class="text-base font-bold text-slate-800">📲 如何把「旅費分帳本」釘選到手機桌面？</h3>
+        <button onclick="closeInstallModal()" class="p-1.5 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
+
+      <div id="iframe-warning-box" class="hidden bg-amber-50 border border-amber-200 rounded-xl p-3 text-xs text-amber-900 space-y-1.5">
+        <div class="font-bold">⚠️ 偵測到你目前在「對話預覽框」中</div>
+        <p class="leading-relaxed">在預覽框內直接按瀏覽器的「加入主畫面」，會把整個聊天網頁釘選起來，而不是單獨這個記帳本！</p>
+        <p class="font-semibold text-amber-950">👉 請先點右上角「匯出 / 分享 / 新分頁開啟」或先下載成 HTML 檔案再用手機瀏覽器開啟。</p>
+      </div>
+
+      <div class="space-y-2.5 text-xs text-slate-600">
+        <div class="bg-slate-50 rounded-xl p-3 border border-slate-200/70 space-y-1">
+          <div class="font-bold text-slate-800">🍎 iPhone (Safari 瀏覽器)</div>
+          <p>1. 確認網址列是獨立網頁（非對話預覽框）。</p>
+          <p>2. 點擊下方工具列的<strong>「分享按鈕（方框向上箭頭）」</strong>。</p>
+          <p>3. 往下滑選擇<strong>「加入主畫面」</strong>即可出現專屬圖示。</p>
+        </div>
+
+        <div class="bg-slate-50 rounded-xl p-3 border border-slate-200/70 space-y-1">
+          <div class="font-bold text-slate-800">🤖 Android (Chrome 瀏覽器)</div>
+          <p>1. 確認網址列是獨立網頁（若是下載的本機檔，建議先點右上角「下載單機版 HTML」再開啟）。</p>
+          <p>2. 點擊右上角<strong>「⋮ 更多選項」</strong>→ 選擇<strong>「加到主畫面」</strong>或<strong>「安裝應用程式」</strong>。</p>
+        </div>
+      </div>
+
+      <div class="pt-1 flex gap-2">
+        <button type="button" onclick="downloadStandaloneHtml()" class="flex-1 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs shadow-sm transition">
+          ⬇️ 下載單機版網頁檔 (.html)
+        </button>
+        <button type="button" onclick="closeInstallModal()" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs transition">
+          我知道了
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ==========================================
+    // 1. State & Constants (保留原始儲存鍵名以相容舊資料)
+    // ==========================================
+    const STORAGE_KEY = 'travel_expense_split_v1';
+
+    const CURRENCY_SYMBOLS = {
+      JPY: '¥',
+      KRW: '₩',
+      USD: '$',
+      EUR: '€',
+      THB: '฿',
+      SGD: 'S$'
+    };
+
+    const CATEGORIES = [
+      { id: '餐飲', icon: '🍜', label: '餐飲' },
+      { id: '交通', icon: '🚄', label: '交通' },
+      { id: '住宿', icon: '🏨', label: '住宿' },
+      { id: '印刷', icon: '🖨️', label: '印刷' },
+      { id: '雜支', icon: '📎', label: '雜支' },
+      { id: '購物', icon: '🛍️', label: '購物' },
+      { id: '票券', icon: '🎟️', label: '票券' },
+      { id: '其他', icon: '📦', label: '其他' }
+    ];
+    const DEFAULT_PROJECTS = [
+      '新北道路研究計畫',
+      '115新竹人行道',
+      '115新北人行道',
+      '115花蓮人行道',
+      '115-116管挖'
+    ];
+
+    let appState = {
+      settings: {
+        foreignCurrency: 'JPY',
+        cashRate: 0.215,
+        cardFeePercent: 1.5,
+        companions: ['我', '同事A', '同事B', '鴨霸', '徐胖'],
+        projects: [...DEFAULT_PROJECTS],
+        defaultProjects: [...DEFAULT_PROJECTS],
+        geminiApiKey: ''
+      },
+      expenses: [],
+      isDemoData: false
+    };
+
+    // 使用者備份資料（初次載入或點擊恢復備份時預設倒回）
+    const USER_BACKUP_DATA = {
+      settings: {
+        foreignCurrency: 'JPY',
+        cashRate: 0.215,
+        cardFeePercent: 1.5,
+        companions: ['我', '同事A', '同事B', '鴨霸', '徐胖'],
+        geminiApiKey: ''
+      },
+      expenses: [
+        {
+          id: 'exp-1796782245394',
+          date: '2027-01-10',
+          region: 'domestic',
+          type: 'business',
+          project: '',
+          title: '新驛',
+          category: '住宿',
+          amount: 3051,
+          currency: 'TWD',
+          paymentMethod: 'card',
+          rate: 1,
+          includeFee: false,
+          feePercent: 0,
+          twdAmount: 3051,
+          payer: '我',
+          hasReceipt: false,
+          splits: { '我': 3051 },
+          note: ''
+        },
+        {
+          id: 'exp-1796782196815',
+          date: '2026-11-23',
+          region: 'domestic',
+          type: 'business',
+          project: '',
+          title: '機票',
+          category: '交通',
+          amount: 20158,
+          currency: 'TWD',
+          paymentMethod: 'card',
+          rate: 1,
+          includeFee: false,
+          feePercent: 0,
+          twdAmount: 20158,
+          payer: '我',
+          hasReceipt: true,
+          splits: { '我': 20158 },
+          note: '提供刷卡明細'
+        }
+      ],
+      isDemoData: false
+    };
+
+    // Current Form UI State
+    let formState = {
+      editingId: null,
+      region: 'domestic', // 'domestic' | 'overseas'
+      type: 'business',   // 'business' | 'personal'
+      category: '交通',
+      paymentMethod: 'card', // 'card' | 'cash'
+      payer: '我',
+      splitMode: 'equal', // 'equal' | 'custom'
+      selectedParticipants: ['我', '同事A', '同事B'],
+      customAmounts: {}
+    };
+
+    let displayCurrency = 'TWD'; // 'TWD' | 'FOREIGN'
+    let currentFilter = 'all';   // 'all' | 'business' | 'personal' | 'split'
+    let currentProjectFilter = 'ALL';
+    let rateCache = {};
+
+    // ==========================================
+    // 2. Initialization & Persistence
+    // ==========================================
+    window.addEventListener('DOMContentLoaded', () => {
+      setupPwaHomeScreenMeta();
+      loadState();
+      initFormDefaults();
+      renderAll();
+    });
+
+    function setupPwaHomeScreenMeta() {
+      try {
+        // 產生高解析度 192x192 飛機圖示供 iOS / Android 桌面捷徑使用
+        const canvas = document.createElement('canvas');
+        canvas.width = 192;
+        canvas.height = 192;
+        const ctx = canvas.getContext('2d');
+        ctx.fillStyle = '#2563EB';
+        ctx.beginPath();
+        ctx.roundRect(0, 0, 192, 192, 42);
+        ctx.fill();
+        ctx.font = '104px sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText('✈️', 96, 104);
+        const iconUrl = canvas.toDataURL('image/png');
+
+        const appleIcon = document.getElementById('apple-touch-icon-link');
+        if (appleIcon) appleIcon.href = iconUrl;
+
+        const manifest = {
+          name: '旅費公私分帳本',
+          short_name: '旅費分帳本',
+          start_url: window.location.href,
+          display: 'standalone',
+          background_color: '#F5F6F8',
+          theme_color: '#2563EB',
+          icons: [{ src: iconUrl, sizes: '192x192', type: 'image/png' }]
+        };
+        const manifestBlob = new Blob([JSON.stringify(manifest)], { type: 'application/manifest+json' });
+        const manifestLink = document.getElementById('manifest-link');
+        if (manifestLink) manifestLink.href = URL.createObjectURL(manifestBlob);
+      } catch (e) {
+        console.warn('PWA meta setup skipped:', e);
+      }
+    }
+
+    function openInstallModal() {
+      const warnBox = document.getElementById('iframe-warning-box');
+      if (window.self !== window.top) {
+        warnBox.classList.remove('hidden');
+      } else {
+        warnBox.classList.add('hidden');
+      }
+      document.getElementById('install-modal').classList.remove('hidden');
+    }
+
+    function closeInstallModal() {
+      document.getElementById('install-modal').classList.add('hidden');
+    }
+
+    function downloadStandaloneHtml() {
+      const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+      const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = '旅費公私分帳本.html';
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('⬇️ 已下載單機版 HTML，請用手機瀏覽器開啟後加入主畫面');
+    }
+
+    function loadState() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          // 若目前儲存的是範例資料且尚未建立真實紀錄，直接改為倒回你的備份資料
+          if (parsed.isDemoData) {
+            restoreUserBackupData();
+            return;
+          }
+          const mergedSettings = {
+            ...appState.settings,
+            ...(parsed.settings || {})
+          };
+          const sourceProjects = Array.isArray(mergedSettings.projects) && mergedSettings.projects.length > 0
+            ? mergedSettings.projects
+            : (Array.isArray(mergedSettings.defaultProjects) && mergedSettings.defaultProjects.length > 0
+                ? mergedSettings.defaultProjects
+                : [...DEFAULT_PROJECTS]);
+          // 過濾掉舊版殘留的非指定預設專案（如「管挖評選」），保留指定五項與使用者手動新增項目
+          const filteredSaved = sourceProjects.filter(p => p !== '管挖評選');
+          mergedSettings.projects = Array.from(new Set([...DEFAULT_PROJECTS, ...filteredSaved]));
+          mergedSettings.defaultProjects = [...mergedSettings.projects];
+          mergedSettings.companions = Array.from(new Set([...(mergedSettings.companions || []), '鴨霸', '徐胖']));
+          appState = {
+            ...appState,
+            ...parsed,
+            settings: mergedSettings,
+            expenses: Array.isArray(parsed.expenses)
+              ? parsed.expenses.map(exp => ({
+                  ...exp,
+                  region: exp.region || (exp.currency === 'TWD' ? 'domestic' : 'overseas'),
+                  project: exp.project || ''
+                }))
+              : []
+          };
+        } else {
+          restoreUserBackupData();
+        }
+      } catch (e) {
+        console.error('Failed to load state', e);
+        restoreUserBackupData();
+      }
+    }
+
+    function restoreUserBackupData() {
+      appState = {
+        settings: {
+          ...USER_BACKUP_DATA.settings,
+          companions: [...USER_BACKUP_DATA.settings.companions],
+          projects: [...DEFAULT_PROJECTS],
+          defaultProjects: [...DEFAULT_PROJECTS]
+        },
+        expenses: USER_BACKUP_DATA.expenses.map(exp => ({
+          ...exp,
+          splits: { ...exp.splits }
+        })),
+        isDemoData: false
+      };
+      saveState();
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+      } catch (e) {
+        showToast('儲存失敗，瀏覽器空間可能已滿', 'error');
+      }
+    }
+
+    function seedDemoData() {
+      restoreUserBackupData();
+    }
+
+    function getTodayStr() {
+      const now = new Date();
+      const offset = now.getTimezoneOffset() * 60000;
+      return new Date(now.getTime() - offset).toISOString().split('T')[0];
+    }
+
+    // ==========================================
+    // 3. Exchange Rate Fetching (Historical / Latest)
+    // ==========================================
+    async function fetchHistoricalRate(manualTrigger = false) {
+      if (formState.region === 'domestic') return;
+      const currencySelect = document.getElementById('input-currency').value;
+      if (currencySelect === 'TWD') return;
+
+      const targetCurr = appState.settings.foreignCurrency;
+      const dateStr = document.getElementById('input-date').value || getTodayStr();
+      const paymentMethod = formState.paymentMethod;
+
+      if (paymentMethod === 'cash' && !manualTrigger) {
+        document.getElementById('input-rate').value = appState.settings.cashRate;
+        document.getElementById('rate-source-hint').textContent = '已套用設定的現金換匯匯率';
+        updateLiveCalculation();
+        return;
+      }
+
+      const cacheKey = `${targetCurr}_${dateStr}`;
+      if (rateCache[cacheKey] && !manualTrigger) {
+        document.getElementById('input-rate').value = rateCache[cacheKey];
+        document.getElementById('rate-source-hint').textContent = `已帶入 ${dateStr} 參考匯率`;
+        updateLiveCalculation();
+        return;
+      }
+
+      const hintEl = document.getElementById('rate-source-hint');
+      hintEl.textContent = '⏳ 正在查詢該日匯率...';
+
+      try {
+        const today = getTodayStr();
+        const apiDate = dateStr > today ? 'latest' : dateStr;
+        const currLower = targetCurr.toLowerCase();
+        const url = `https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@${apiDate}/v1/currencies/${currLower}.json`;
+
+        const res = await fetch(url);
+        if (!res.ok) throw new Error('Historical API fallback');
+        const data = await res.json();
+        const rate = data[currLower]?.twd;
+
+        if (rate) {
+          const formattedRate = Number(rate.toFixed(4));
+          rateCache[cacheKey] = formattedRate;
+          document.getElementById('input-rate').value = formattedRate;
+          hintEl.textContent = `✅ 已更新 ${apiDate === 'latest' ? '今日' : apiDate} 匯率`;
+          if (manualTrigger) showToast(`已更新 ${targetCurr} 匯率：${formattedRate}`);
+        } else {
+          throw new Error('Rate not found');
+        }
+      } catch (err) {
+        try {
+          const res2 = await fetch(`https://open.er-api.com/v6/latest/${targetCurr}`);
+          const data2 = await res2.json();
+          const rate2 = data2?.rates?.TWD;
+          if (rate2) {
+            const formattedRate = Number(rate2.toFixed(4));
+            rateCache[cacheKey] = formattedRate;
+            document.getElementById('input-rate').value = formattedRate;
+            hintEl.textContent = `✅ 已帶入最新參考匯率`;
+          } else {
+            throw new Error('Fallback failed');
+          }
+        } catch (err2) {
+          document.getElementById('input-rate').value = appState.settings.cashRate;
+          hintEl.textContent = `⚠️ 離線模式：使用預設匯率 ${appState.settings.cashRate}`;
+        }
+      }
+
+      updateLiveCalculation();
+    }
+
+    // ==========================================
+    // 4. Form Controls & Live Calculations
+    // ==========================================
+    function initFormDefaults() {
+      document.getElementById('input-date').value = getTodayStr();
+      updateCurrencyLabels();
+      renderProjectQuickPills();
+      renderCategoryPills();
+      renderPayerAndParticipants();
+      setRegionMode('domestic');
+      setExpenseType('business');
+      setPaymentMethod('card');
+    }
+
+    function updateCurrencyLabels() {
+      const curr = appState.settings.foreignCurrency;
+      const sym = CURRENCY_SYMBOLS[curr] || '';
+      const selectEl = document.getElementById('input-currency');
+      selectEl.options[0].text = `${curr} ${sym}`;
+      document.getElementById('fee-percent-display').textContent = appState.settings.cardFeePercent;
+
+      const badge = document.getElementById('ai-status-badge');
+      const hint = document.getElementById('ai-demo-hint');
+      if (appState.settings.geminiApiKey && appState.settings.geminiApiKey.trim().length > 10) {
+        badge.textContent = 'AI 已就緒';
+        badge.className = 'text-[10px] font-semibold px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-700';
+        hint.classList.add('hidden');
+      } else {
+        badge.textContent = '未設 Key';
+        badge.className = 'text-[10px] font-medium px-1.5 py-0.5 rounded bg-white/80 text-indigo-600';
+        hint.classList.remove('hidden');
+      }
+    }
+
+    /**
+     * 國內 / 國外模式切換
+     */
+    function setRegionMode(region) {
+      formState.region = region;
+      const domBtn = document.getElementById('region-btn-domestic');
+      const ovsBtn = document.getElementById('region-btn-overseas');
+      const domBadge = document.getElementById('domestic-currency-badge');
+      const currSelect = document.getElementById('input-currency');
+      const rateBox = document.getElementById('exchange-rate-box');
+
+      if (region === 'domestic') {
+        domBtn.className = 'py-2 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 bg-emerald-600 text-white shadow-sm';
+        ovsBtn.className = 'py-2 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900';
+
+        // 國內模式：鎖定台幣並徹底隱藏匯率區塊
+        currSelect.value = 'TWD';
+        currSelect.classList.add('hidden');
+        domBadge.classList.remove('hidden');
+        rateBox.classList.add('hidden');
+      } else {
+        ovsBtn.className = 'py-2 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 bg-indigo-600 text-white shadow-sm';
+        domBtn.className = 'py-2 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900';
+
+        // 國外模式：預設外幣並展開匯率換算區塊
+        domBadge.classList.add('hidden');
+        currSelect.classList.remove('hidden');
+        if (currSelect.value === 'TWD') {
+          currSelect.value = 'FOREIGN';
+        }
+        handleDateOrCurrencyChange();
+      }
+
+      renderPayerAndParticipants();
+      updateLiveCalculation();
+    }
+
+    function setExpenseType(type) {
+      formState.type = type;
+      const bizBtn = document.getElementById('type-btn-business');
+      const perBtn = document.getElementById('type-btn-personal');
+      const bizBox = document.getElementById('business-options-box');
+      const perBox = document.getElementById('personal-options-box');
+      const submitBtn = document.getElementById('btn-submit-expense');
+      const projectBox = document.getElementById('project-input-box');
+      const projectHint = document.getElementById('project-required-hint');
+
+      if (type === 'business') {
+        bizBtn.className = 'py-2 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 bg-blue-600 text-white shadow-sm';
+        perBtn.className = 'py-2 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900';
+        bizBox.classList.remove('hidden');
+        perBox.classList.add('hidden');
+        projectBox.className = 'bg-blue-50/70 border border-blue-200/80 rounded-xl p-3 space-y-2';
+        projectHint.textContent = '(出差報帳建議選擇)';
+        submitBtn.className = 'w-full py-3 rounded-xl bg-blue-600 hover:bg-blue-700 active:scale-[0.99] transition text-white font-bold text-sm shadow-md shadow-blue-600/20 flex items-center justify-center gap-1.5';
+      } else {
+        perBtn.className = 'py-2 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 bg-teal-600 text-white shadow-sm';
+        bizBtn.className = 'py-2 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900';
+        bizBox.classList.add('hidden');
+        perBox.classList.remove('hidden');
+        projectBox.className = 'bg-slate-50 border border-slate-200/80 rounded-xl p-3 space-y-2';
+        projectHint.textContent = '(選填，個人消費可留空)';
+        submitBtn.className = 'w-full py-3 rounded-xl bg-teal-600 hover:bg-teal-700 active:scale-[0.99] transition text-white font-bold text-sm shadow-md shadow-teal-600/20 flex items-center justify-center gap-1.5';
+        if (formState.category === '印刷') {
+          formState.category = '餐飲';
+        }
+        renderPayerAndParticipants();
+      }
+      renderCategoryPills();
+      updateLiveCalculation();
+    }
+
+    function getAllKnownProjects() {
+      const configured = Array.isArray(appState.settings.projects) && appState.settings.projects.length > 0
+        ? appState.settings.projects
+        : (appState.settings.defaultProjects || DEFAULT_PROJECTS);
+      const set = new Set(configured);
+      appState.expenses.forEach(e => {
+        if (e.project && e.project.trim()) {
+          set.add(e.project.trim());
+        }
+      });
+      return Array.from(set);
+    }
+
+    function renderProjectQuickPills() {
+      const selectEl = document.getElementById('input-project-select');
+      const customInput = document.getElementById('input-project');
+      const projects = getAllKnownProjects();
+      const prevVal = customInput.value.trim();
+
+      selectEl.innerHTML = `<option value="">-- 請選擇專案（選填） --</option>` +
+        projects.map(proj => `<option value="${escapeHtml(proj)}">📁 ${escapeHtml(proj)}</option>`).join('') +
+        `<option value="__CUSTOM__">✏️ 手動輸入其他專案...</option>`;
+
+      if (prevVal && projects.includes(prevVal)) {
+        selectEl.value = prevVal;
+        customInput.classList.add('hidden');
+      } else if (prevVal) {
+        selectEl.value = '__CUSTOM__';
+        customInput.classList.remove('hidden');
+      } else {
+        selectEl.value = '';
+        customInput.classList.add('hidden');
+      }
+    }
+
+    function handleProjectSelectChange(val) {
+      const customInput = document.getElementById('input-project');
+      if (val === '__CUSTOM__') {
+        customInput.value = '';
+        customInput.classList.remove('hidden');
+        customInput.focus();
+      } else {
+        customInput.value = val;
+        customInput.classList.add('hidden');
+      }
+    }
+
+    function clearProjectSelection() {
+      const selectEl = document.getElementById('input-project-select');
+      const customInput = document.getElementById('input-project');
+      selectEl.value = '';
+      customInput.value = '';
+      customInput.classList.add('hidden');
+    }
+
+    function toggleBizColleaguePaid() {
+      const checked = document.getElementById('input-biz-colleague-paid').checked;
+      const box = document.getElementById('biz-payer-select-box');
+      if (checked) {
+        box.classList.remove('hidden');
+        const select = document.getElementById('input-biz-payer');
+        const colleagues = appState.settings.companions.filter(c => c !== '我');
+        select.innerHTML = colleagues.length
+          ? colleagues.map(c => `<option value="${c}">${c}</option>`).join('')
+          : `<option value="同事A">同事A</option>`;
+      } else {
+        box.classList.add('hidden');
+      }
+    }
+
+    function setPaymentMethod(method) {
+      formState.paymentMethod = method;
+      const cardBtn = document.getElementById('pay-btn-card');
+      const cashBtn = document.getElementById('pay-btn-cash');
+      const feeLabel = document.getElementById('fee-checkbox-label');
+      const rateLabel = document.getElementById('rate-label');
+
+      if (method === 'card') {
+        cardBtn.className = 'py-1.5 rounded-lg text-[11px] font-bold bg-white text-slate-800 shadow-sm transition';
+        cashBtn.className = 'py-1.5 rounded-lg text-[11px] font-bold text-slate-500 transition';
+        feeLabel.classList.remove('invisible');
+        document.getElementById('input-include-fee').checked = true;
+        rateLabel.textContent = '刷卡日匯率:';
+        if (formState.region === 'overseas') fetchHistoricalRate(false);
+      } else {
+        cashBtn.className = 'py-1.5 rounded-lg text-[11px] font-bold bg-white text-slate-800 shadow-sm transition';
+        cardBtn.className = 'py-1.5 rounded-lg text-[11px] font-bold text-slate-500 transition';
+        feeLabel.classList.add('invisible');
+        document.getElementById('input-include-fee').checked = false;
+        rateLabel.textContent = '現金匯率:';
+        document.getElementById('input-rate').value = appState.settings.cashRate;
+        document.getElementById('rate-source-hint').textContent = '已套用設定的現金換匯匯率';
+        updateLiveCalculation();
+      }
+    }
+
+    function handleDateOrCurrencyChange() {
+      const rateBox = document.getElementById('exchange-rate-box');
+      if (formState.region === 'domestic') {
+        document.getElementById('input-currency').value = 'TWD';
+        rateBox.classList.add('hidden');
+        updateLiveCalculation();
+        return;
+      }
+
+      const curr = document.getElementById('input-currency').value;
+      if (curr === 'TWD') {
+        rateBox.classList.add('hidden');
+      } else {
+        rateBox.classList.remove('hidden');
+        fetchHistoricalRate(false);
+      }
+      renderPayerAndParticipants();
+      updateLiveCalculation();
+    }
+
+    function renderCategoryPills() {
+      const container = document.getElementById('category-pills');
+      const availableCategories = formState.type === 'personal'
+        ? CATEGORIES.filter(cat => cat.id !== '印刷')
+        : CATEGORIES;
+
+      if (!availableCategories.some(cat => cat.id === formState.category)) {
+        formState.category = availableCategories[0].id;
+      }
+
+      container.innerHTML = availableCategories.map(cat => {
+        const active = formState.category === cat.id;
+        return `
+          <button type="button" onclick="selectCategory('${cat.id}')" class="shrink-0 px-3 py-1.5 rounded-xl text-xs font-semibold transition flex items-center gap-1 ${
+            active
+              ? 'bg-slate-800 text-white shadow-xs'
+              : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+          }">
+            <span>${cat.icon}</span>
+            <span>${cat.label}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectCategory(catId) {
+      formState.category = catId;
+      renderCategoryPills();
+    }
+
+    function renderPayerAndParticipants() {
+      const people = appState.settings.companions;
+      if (!people.includes(formState.payer)) formState.payer = '我';
+      formState.selectedParticipants = formState.selectedParticipants.filter(p => people.includes(p));
+      if (formState.selectedParticipants.length === 0) {
+        formState.selectedParticipants = [...people];
+      }
+
+      const payerContainer = document.getElementById('payer-pills');
+      payerContainer.innerHTML = people.map(person => {
+        const active = formState.payer === person;
+        return `
+          <button type="button" onclick="selectPayer('${person}')" class="px-2.5 py-1 rounded-lg text-xs font-bold transition ${
+            active ? 'bg-teal-600 text-white shadow-xs' : 'bg-white text-slate-600 border border-teal-200/80'
+          }">${person}</button>
+        `;
+      }).join('');
+
+      const listContainer = document.getElementById('split-participants-list');
+      const isTwd = formState.region === 'domestic' || document.getElementById('input-currency').value === 'TWD';
+      const currSym = isTwd ? 'NT$' : (CURRENCY_SYMBOLS[appState.settings.foreignCurrency] || '');
+
+      listContainer.innerHTML = people.map(person => {
+        const checked = formState.selectedParticipants.includes(person);
+        const customVal = formState.customAmounts[person] || '';
+        return `
+          <div class="flex items-center justify-between bg-white px-2.5 py-1.5 rounded-lg border border-teal-100">
+            <label class="flex items-center gap-2 text-xs font-semibold text-slate-700 cursor-pointer flex-1">
+              <input type="checkbox" ${checked ? 'checked' : ''} onchange="toggleParticipant('${person}')" class="rounded text-teal-600 focus:ring-0" />
+              <span>${person}</span>
+            </label>
+            ${
+              formState.splitMode === 'custom'
+                ? `<div class="flex items-center gap-1">
+                    <span class="text-[11px] text-slate-400">${currSym}</span>
+                    <input type="number" inputmode="decimal" value="${customVal}" oninput="updateCustomAmount('${person}', this.value)" placeholder="0" class="w-20 bg-slate-50 border border-slate-200 rounded px-2 py-0.5 text-xs font-bold text-right text-slate-800" />
+                  </div>`
+                : `<span class="text-[11px] text-slate-400" id="equal-share-${person}">${checked ? '均分' : '不分攤'}</span>`
+            }
+          </div>
+        `;
+      }).join('');
+
+      updateLiveCalculation();
+    }
+
+    function selectPayer(person) {
+      formState.payer = person;
+      renderPayerAndParticipants();
+    }
+
+    function setSplitMode(mode) {
+      formState.splitMode = mode;
+      const eqBtn = document.getElementById('split-mode-equal');
+      const cuBtn = document.getElementById('split-mode-custom');
+      if (mode === 'equal') {
+        eqBtn.className = 'px-2 py-0.5 rounded-md bg-teal-600 text-white transition';
+        cuBtn.className = 'px-2 py-0.5 rounded-md text-slate-600 transition';
+      } else {
+        cuBtn.className = 'px-2 py-0.5 rounded-md bg-teal-600 text-white transition';
+        eqBtn.className = 'px-2 py-0.5 rounded-md text-slate-600 transition';
+      }
+      renderPayerAndParticipants();
+    }
+
+    function toggleParticipant(person) {
+      if (formState.selectedParticipants.includes(person)) {
+        if (formState.selectedParticipants.length === 1) {
+          showToast('至少需要選擇一位分攤對象', 'warning');
+          renderPayerAndParticipants();
+          return;
+        }
+        formState.selectedParticipants = formState.selectedParticipants.filter(p => p !== person);
+      } else {
+        formState.selectedParticipants.push(person);
+      }
+      renderPayerAndParticipants();
+    }
+
+    function updateCustomAmount(person, val) {
+      formState.customAmounts[person] = parseFloat(val) || 0;
+      if (parseFloat(val) > 0 && !formState.selectedParticipants.includes(person)) {
+        formState.selectedParticipants.push(person);
+      }
+      updateLiveCalculation();
+    }
+
+    function updateLiveCalculation() {
+      const rawAmount = parseFloat(document.getElementById('input-amount').value) || 0;
+      const isDomestic = formState.region === 'domestic';
+      const curr = isDomestic ? 'TWD' : document.getElementById('input-currency').value;
+      const rate = parseFloat(document.getElementById('input-rate').value) || appState.settings.cashRate;
+      const includeFee = !isDomestic && document.getElementById('input-include-fee').checked && formState.paymentMethod === 'card';
+      const feeMultiplier = includeFee ? (1 + appState.settings.cardFeePercent / 100) : 1;
+
+      const twdTotal = curr === 'TWD'
+        ? Math.round(rawAmount)
+        : Math.round(rawAmount * rate * feeMultiplier);
+
+      document.getElementById('live-twd-preview').textContent = `NT$ ${twdTotal.toLocaleString()}`;
+
+      if (formState.type === 'personal') {
+        const previewBar = document.getElementById('split-preview-bar');
+        const sym = curr === 'TWD' ? 'NT$' : (CURRENCY_SYMBOLS[appState.settings.foreignCurrency] || '');
+
+        if (formState.splitMode === 'equal') {
+          const count = formState.selectedParticipants.length || 1;
+          const perOrig = (rawAmount / count).toFixed(curr === 'TWD' ? 0 : 1);
+          const perTwd = Math.round(twdTotal / count);
+          previewBar.innerHTML = curr === 'TWD'
+            ? `<span>${count} 人均分，每人約：</span><span class="font-bold">NT$ ${perTwd.toLocaleString()}</span>`
+            : `<span>${count} 人均分，每人約：</span><span class="font-bold">${sym} ${Number(perOrig).toLocaleString()} (NT$ ${perTwd.toLocaleString()})</span>`;
+
+          appState.settings.companions.forEach(p => {
+            const el = document.getElementById(`equal-share-${p}`);
+            if (el) {
+              el.textContent = formState.selectedParticipants.includes(p)
+                ? `${sym} ${Number(perOrig).toLocaleString()}`
+                : '不分攤';
+            }
+          });
+        } else {
+          const customSum = formState.selectedParticipants.reduce((sum, p) => sum + (formState.customAmounts[p] || 0), 0);
+          const diff = rawAmount - customSum;
+          const statusColor = Math.abs(diff) < 0.1 ? 'text-emerald-700' : 'text-rose-600';
+          previewBar.innerHTML = `
+            <span>已分配：${sym} ${customSum.toLocaleString()}</span>
+            <span class="font-bold ${statusColor}">${Math.abs(diff) < 0.1 ? '✅ 金額相符' : `差額：${sym} ${diff.toFixed(1)}`}</span>
+          `;
+        }
+      }
+    }
+
+    // ==========================================
+    // 5. Save, Edit, Delete Expense
+    // ==========================================
+    function saveExpense() {
+      const date = document.getElementById('input-date').value || getTodayStr();
+      const project = document.getElementById('input-project').value.trim();
+      const title = document.getElementById('input-title').value.trim();
+      const amount = parseFloat(document.getElementById('input-amount').value);
+      const isDomestic = formState.region === 'domestic';
+      const curr = isDomestic ? 'TWD' : document.getElementById('input-currency').value;
+      const rate = (isDomestic || curr === 'TWD') ? 1 : (parseFloat(document.getElementById('input-rate').value) || appState.settings.cashRate);
+      const includeFee = !isDomestic && curr !== 'TWD' && document.getElementById('input-include-fee').checked && formState.paymentMethod === 'card';
+      const feePercent = includeFee ? appState.settings.cardFeePercent : 0;
+      const twdAmount = (isDomestic || curr === 'TWD') ? Math.round(amount) : Math.round(amount * rate * (1 + feePercent / 100));
+      const note = document.getElementById('input-note').value.trim();
+
+      if (!title) {
+        showToast('請輸入項目名稱（例如：高鐵車票、報告書印刷）', 'warning');
+        document.getElementById('input-title').focus();
+        return;
+      }
+      if (!amount || amount <= 0) {
+        showToast('請輸入大於 0 的消費金額', 'warning');
+        document.getElementById('input-amount').focus();
+        return;
+      }
+
+      let payer = '我';
+      let hasReceipt = false;
+      let splits = {};
+
+      if (formState.type === 'business') {
+        hasReceipt = document.getElementById('input-has-receipt').checked;
+        const colleaguePaid = document.getElementById('input-biz-colleague-paid').checked;
+        payer = colleaguePaid ? document.getElementById('input-biz-payer').value : '我';
+        splits = { '我': amount };
+      } else {
+        payer = formState.payer;
+        if (formState.splitMode === 'equal') {
+          const count = formState.selectedParticipants.length;
+          const share = amount / count;
+          formState.selectedParticipants.forEach(p => {
+            splits[p] = share;
+          });
+        } else {
+          const customSum = formState.selectedParticipants.reduce((sum, p) => sum + (formState.customAmounts[p] || 0), 0);
+          if (Math.abs(amount - customSum) > 0.5) {
+            showToast(`各自輸入金額加總 (${customSum}) 與總金額 (${amount}) 不符喔！`, 'warning');
+            return;
+          }
+          formState.selectedParticipants.forEach(p => {
+            if ((formState.customAmounts[p] || 0) > 0) {
+              splits[p] = formState.customAmounts[p];
+            }
+          });
+        }
+      }
+
+      const record = {
+        id: formState.editingId || 'exp-' + Date.now(),
+        date,
+        region: formState.region,
+        type: formState.type,
+        project,
+        title,
+        category: formState.category,
+        amount,
+        currency: curr,
+        paymentMethod: formState.paymentMethod,
+        rate,
+        includeFee,
+        feePercent,
+        twdAmount,
+        payer,
+        hasReceipt,
+        splits,
+        note
+      };
+
+      if (formState.editingId) {
+        const idx = appState.expenses.findIndex(e => e.id === formState.editingId);
+        if (idx !== -1) appState.expenses[idx] = record;
+        showToast('✅ 已更新這筆紀錄');
+      } else {
+        appState.expenses.unshift(record);
+        showToast('✅ 已新增一筆記帳');
+      }
+
+      saveState();
+      resetForm();
+      renderAll();
+    }
+
+    function editExpense(id) {
+      const item = appState.expenses.find(e => e.id === id);
+      if (!item) return;
+
+      formState.editingId = item.id;
+      formState.category = item.category;
+      const itemRegion = item.region || (item.currency === 'TWD' ? 'domestic' : 'overseas');
+
+      setRegionMode(itemRegion);
+      setExpenseType(item.type);
+      setPaymentMethod(item.paymentMethod);
+
+      document.getElementById('form-title').textContent = '✏️ 編輯這筆消費';
+      document.getElementById('btn-cancel-edit').classList.remove('hidden');
+      document.getElementById('btn-submit-expense').innerHTML = '<span>💾 儲存修改</span>';
+
+      document.getElementById('input-date').value = item.date;
+      document.getElementById('input-project').value = item.project || '';
+      renderProjectQuickPills();
+      document.getElementById('input-title').value = item.title;
+      document.getElementById('input-amount').value = item.amount;
+      document.getElementById('input-currency').value = item.currency;
+      document.getElementById('input-rate').value = item.rate;
+      document.getElementById('input-include-fee').checked = item.includeFee;
+      document.getElementById('input-note').value = item.note || '';
+
+      handleDateOrCurrencyChange();
+      renderCategoryPills();
+
+      if (item.type === 'business') {
+        document.getElementById('input-has-receipt').checked = item.hasReceipt;
+        const isColleague = item.payer !== '我';
+        document.getElementById('input-biz-colleague-paid').checked = isColleague;
+        toggleBizColleaguePaid();
+        if (isColleague) {
+          document.getElementById('input-biz-payer').value = item.payer;
+        }
+      } else {
+        formState.payer = item.payer;
+        formState.selectedParticipants = Object.keys(item.splits);
+        const values = Object.values(item.splits);
+        const isEqual = values.every(v => Math.abs(v - values[0]) < 0.01);
+        formState.splitMode = isEqual ? 'equal' : 'custom';
+        formState.customAmounts = { ...item.splits };
+        setSplitMode(formState.splitMode);
+      }
+
+      updateLiveCalculation();
+      document.getElementById('expense-form-card').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function deleteExpense(id) {
+      appState.expenses = appState.expenses.filter(e => e.id !== id);
+      saveState();
+      renderAll();
+      showToast('🗑️ 已刪除該筆紀錄');
+    }
+
+    function resetForm() {
+      formState.editingId = null;
+      formState.customAmounts = {};
+      formState.selectedParticipants = [...appState.settings.companions];
+      formState.payer = '我';
+
+      document.getElementById('form-title').textContent = '✍️ 新增一筆消費';
+      document.getElementById('btn-cancel-edit').classList.add('hidden');
+      document.getElementById('btn-submit-expense').innerHTML = '<span>➕ 新增這筆記帳</span>';
+
+      document.getElementById('input-title').value = '';
+      document.getElementById('input-amount').value = '';
+      document.getElementById('input-note').value = '';
+      document.getElementById('input-biz-colleague-paid').checked = false;
+      toggleBizColleaguePaid();
+
+      renderPayerAndParticipants();
+      updateLiveCalculation();
+    }
+
+    // ==========================================
+    // 6. AI Receipt Scanner (Gemini Vision REST API)
+    // ==========================================
+    function triggerReceiptInput() {
+      document.getElementById('receipt-file-input').click();
+    }
+
+    async function handleReceiptUpload(event) {
+      const file = event.target.files?.[0];
+      if (!file) return;
+
+      const apiKey = appState.settings.geminiApiKey?.trim();
+      if (!apiKey) {
+        showToast('請先點右上角「⚙️ 設定」貼上 Gemini API Key，或先點「試用模擬辨識」體驗！', 'warning');
+        event.target.value = '';
+        return;
+      }
+
+      const btn = document.getElementById('btn-scan-receipt');
+      const btnText = document.getElementById('scan-btn-text');
+      btn.disabled = true;
+      btnText.textContent = '⏳ AI 辨識中...';
+
+      try {
+        const base64Data = await compressImageToBase64(file, 1024);
+        const prompt = `你是一個旅遊與出差記帳助手。請分析這張收據/發票照片，並以純 JSON 格式回傳以下欄位（不要包含 markdown 標記）：
+{
+  "date": "YYYY-MM-DD 格式的消費日期，若無年份請推斷為 ${new Date().getFullYear()}，完全找不到則回傳空字串",
+  "title": "簡短好懂的繁體中文消費項目名稱（包含店名或主要商品，例如：影印店報告書裝訂、高鐵車票、7-ELEVEN 飲料）",
+  "amount": 含稅總金額純數字（例如 1580，不要逗號或貨幣符號）,
+  "category": "從以下八個選一個最貼切的：餐飲、交通、住宿、印刷、雜支、購物、票券、其他",
+  "currency": "如果是台灣發票或台幣收據回傳 TWD，其他外幣收據回傳 FOREIGN"
+}`;
+
+        const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            contents: [{
+              parts: [
+                { text: prompt },
+                { inline_data: { mime_type: 'image/jpeg', data: base64Data } }
+              ]
+            }]
+          })
+        });
+
+        if (!response.ok) throw new Error('Gemini API 呼叫失敗，請檢查 API Key 是否正確');
+
+        const data = await response.json();
+        const rawText = data.candidates?.[0]?.content?.parts?.[0]?.text || '';
+        const cleanJson = rawText.replace(/```json|```/g, '').trim();
+        const parsed = JSON.parse(cleanJson);
+
+        applyScannedData(parsed);
+        showToast('✨ 收據辨識完成！已自動填入欄位');
+      } catch (err) {
+        console.error(err);
+        showToast('辨識失敗：' + (err.message || '請確認網路或 API Key'), 'error');
+      } finally {
+        btn.disabled = false;
+        btnText.textContent = '拍照 / 選圖';
+        event.target.value = '';
+      }
+    }
+
+    function compressImageToBase64(file, maxWidth) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = e => {
+          const img = new Image();
+          img.onload = () => {
+            const canvas = document.createElement('canvas');
+            let width = img.width;
+            let height = img.height;
+            if (width > maxWidth) {
+              height = Math.round((height * maxWidth) / width);
+              width = maxWidth;
+            }
+            canvas.width = width;
+            canvas.height = height;
+            const ctx = canvas.getContext('2d');
+            ctx.drawImage(img, 0, 0, width, height);
+            const dataUrl = canvas.toDataURL('image/jpeg', 0.8);
+            resolve(dataUrl.split(',')[1]);
+          };
+          img.onerror = reject;
+          img.src = e.target.result;
+        };
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function simulateReceiptScan() {
+      const btnText = document.getElementById('scan-btn-text');
+      btnText.textContent = '⏳ 模擬辨識中...';
+      setTimeout(() => {
+        applyScannedData({
+          date: getTodayStr(),
+          title: '影印輸出中心 評選簡報與報告書印刷裝訂',
+          amount: 1250,
+          category: '印刷',
+          currency: 'TWD'
+        });
+        btnText.textContent = '拍照 / 選圖';
+        showToast('✨ 模擬收據辨識完成！已自動帶入國內台幣與印刷分類');
+      }, 600);
+    }
+
+    function applyScannedData(data) {
+      if (data.date) document.getElementById('input-date').value = data.date;
+      if (data.title) document.getElementById('input-title').value = data.title;
+      if (data.amount) document.getElementById('input-amount').value = data.amount;
+
+      if (data.currency === 'TWD') {
+        setRegionMode('domestic');
+      } else if (data.currency === 'FOREIGN') {
+        setRegionMode('overseas');
+        document.getElementById('input-currency').value = 'FOREIGN';
+      }
+
+      if (data.category && CATEGORIES.some(c => c.id === data.category)) {
+        selectCategory(data.category);
+      }
+      if (formState.type === 'business') {
+        document.getElementById('input-has-receipt').checked = true;
+      }
+      handleDateOrCurrencyChange();
+    }
+
+    // ==========================================
+    // 7. Dashboard Math & List Rendering
+    // ==========================================
+    function toggleDisplayCurrency() {
+      displayCurrency = displayCurrency === 'TWD' ? 'FOREIGN' : 'TWD';
+      const label = document.getElementById('display-currency-label');
+      const curr = appState.settings.foreignCurrency;
+      const sym = CURRENCY_SYMBOLS[curr] || '';
+      label.textContent = displayCurrency === 'TWD' ? '顯示: NT$ 台幣' : `顯示: ${curr} ${sym}`;
+      renderAll();
+    }
+
+    function renderAll() {
+      const demoBanner = document.getElementById('demo-banner');
+      if (appState.isDemoData && appState.expenses.length > 0) {
+        demoBanner.classList.remove('hidden');
+      } else {
+        demoBanner.classList.add('hidden');
+      }
+
+      renderProjectQuickPills();
+      updateProjectFilterOptions();
+      renderDashboard();
+      renderExpenseList();
+    }
+
+    function renderDashboard() {
+      const curr = appState.settings.foreignCurrency;
+      const sym = CURRENCY_SYMBOLS[curr] || '';
+      const fallbackRate = appState.settings.cashRate;
+
+      let businessTwd = 0;
+      let businessForeign = 0;
+      let personalTwd = 0;
+      let personalForeign = 0;
+
+      const netBalances = {};
+      appState.settings.companions.forEach(p => {
+        if (p !== '我') netBalances[p] = 0;
+      });
+
+      appState.expenses.forEach(exp => {
+        const expTwd = exp.twdAmount;
+        const expForeign = exp.currency === 'TWD' ? Math.round(exp.amount / fallbackRate) : exp.amount;
+
+        if (exp.type === 'business') {
+          businessTwd += expTwd;
+          businessForeign += expForeign;
+
+          if (exp.payer !== '我') {
+            netBalances[exp.payer] = (netBalances[exp.payer] || 0) - expTwd;
+          }
+        } else {
+          const myShareOrig = exp.splits['我'] || 0;
+          const ratio = exp.amount > 0 ? (myShareOrig / exp.amount) : 0;
+          personalTwd += Math.round(expTwd * ratio);
+          personalForeign += Math.round(expForeign * ratio);
+
+          if (exp.payer === '我') {
+            Object.entries(exp.splits).forEach(([person, shareOrig]) => {
+              if (person !== '我') {
+                const shareTwd = Math.round(expTwd * (shareOrig / exp.amount));
+                netBalances[person] = (netBalances[person] || 0) + shareTwd;
+              }
+            });
+          } else {
+            if (myShareOrig > 0) {
+              const myShareTwd = Math.round(expTwd * ratio);
+              netBalances[exp.payer] = (netBalances[exp.payer] || 0) - myShareTwd;
+            }
+          }
+        }
+      });
+
+      if (displayCurrency === 'TWD') {
+        document.getElementById('dash-business-main').textContent = `NT$ ${businessTwd.toLocaleString()}`;
+        document.getElementById('dash-business-sub').textContent = `約 ${sym} ${businessForeign.toLocaleString()}`;
+        document.getElementById('dash-personal-main').textContent = `NT$ ${personalTwd.toLocaleString()}`;
+        document.getElementById('dash-personal-sub').textContent = `約 ${sym} ${personalForeign.toLocaleString()}`;
+      } else {
+        document.getElementById('dash-business-main').textContent = `${sym} ${businessForeign.toLocaleString()}`;
+        document.getElementById('dash-business-sub').textContent = `約 NT$ ${businessTwd.toLocaleString()}`;
+        document.getElementById('dash-personal-main').textContent = `${sym} ${personalForeign.toLocaleString()}`;
+        document.getElementById('dash-personal-sub').textContent = `約 NT$ ${personalTwd.toLocaleString()}`;
+      }
+
+      const settlementEl = document.getElementById('dash-settlement-list');
+      const entries = Object.entries(netBalances).filter(([_, val]) => Math.abs(val) >= 1);
+
+      if (entries.length === 0) {
+        settlementEl.innerHTML = `<span class="text-xs text-slate-400">目前沒有待結算的代墊款項 🎉</span>`;
+      } else {
+        settlementEl.innerHTML = entries.map(([person, twdVal]) => {
+          const absTwd = Math.abs(Math.round(twdVal));
+          const absForeign = Math.round(absTwd / fallbackRate);
+          const amountStr = displayCurrency === 'TWD'
+            ? `NT$ ${absTwd.toLocaleString()}`
+            : `${sym} ${absForeign.toLocaleString()}`;
+
+          if (twdVal > 0) {
+            return `<span class="inline-flex items-center gap-1 text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200/80 px-2.5 py-1 rounded-xl">
+              <span>${person} 應給我</span>
+              <span class="underline">${amountStr}</span>
+            </span>`;
+          } else {
+            return `<span class="inline-flex items-center gap-1 text-xs font-bold bg-amber-50 text-amber-800 border border-amber-200/80 px-2.5 py-1 rounded-xl">
+              <span>我應給 ${person}</span>
+              <span class="underline">${amountStr}</span>
+            </span>`;
+          }
+        }).join('');
+      }
+    }
+
+    function updateProjectFilterOptions() {
+      const select = document.getElementById('project-filter-select');
+      const projects = getAllKnownProjects();
+      const prevVal = currentProjectFilter;
+
+      select.innerHTML = `<option value="ALL">全部專案（含未指定）</option>` +
+        `<option value="UNASSIGNED">未指定專案</option>` +
+        projects.map(p => `<option value="${escapeHtml(p)}">📁 ${escapeHtml(p)}</option>`).join('');
+
+      if (prevVal === 'ALL' || prevVal === 'UNASSIGNED' || projects.includes(prevVal)) {
+        select.value = prevVal;
+      } else {
+        currentProjectFilter = 'ALL';
+        select.value = 'ALL';
+      }
+    }
+
+    function setProjectFilter(val) {
+      currentProjectFilter = val;
+      renderExpenseList();
+    }
+
+    function setFilter(filter) {
+      currentFilter = filter;
+      document.querySelectorAll('.filter-tab').forEach(btn => {
+        if (btn.dataset.filter === filter) {
+          btn.className = 'filter-tab shrink-0 px-3 py-1.5 rounded-full text-xs font-bold bg-slate-800 text-white transition';
+        } else {
+          btn.className = 'filter-tab shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold bg-white text-slate-600 border border-slate-200 transition';
+        }
+      });
+      renderExpenseList();
+    }
+
+    function renderExpenseList() {
+      const container = document.getElementById('expense-list-container');
+      const curr = appState.settings.foreignCurrency;
+      const sym = CURRENCY_SYMBOLS[curr] || '';
+
+      // 計算指定專案的出差報帳小計
+      const subtotalBar = document.getElementById('project-subtotal-bar');
+      if (currentProjectFilter !== 'ALL' && currentProjectFilter !== 'UNASSIGNED') {
+        const projBizSum = appState.expenses
+          .filter(e => e.type === 'business' && (e.project || '').trim() === currentProjectFilter)
+          .reduce((sum, e) => sum + (Number(e.twdAmount) || 0), 0);
+        document.getElementById('project-subtotal-amount').textContent = `NT$ ${projBizSum.toLocaleString()}`;
+        subtotalBar.classList.remove('hidden');
+      } else {
+        subtotalBar.classList.add('hidden');
+      }
+
+      const filtered = appState.expenses.filter(exp => {
+        if (currentProjectFilter === 'UNASSIGNED' && (exp.project || '').trim() !== '') return false;
+        if (currentProjectFilter !== 'ALL' && currentProjectFilter !== 'UNASSIGNED' && (exp.project || '').trim() !== currentProjectFilter) return false;
+
+        if (currentFilter === 'business') return exp.type === 'business';
+        if (currentFilter === 'personal') return exp.type === 'personal';
+        if (currentFilter === 'split') {
+          const peopleCount = Object.keys(exp.splits || {}).length;
+          return peopleCount > 1 || exp.payer !== '我';
+        }
+        return true;
+      });
+
+      document.getElementById('list-count-label').textContent = `共 ${filtered.length} 筆`;
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="bg-white rounded-2xl p-8 text-center border border-slate-200/60 card-shadow">
+            <div class="text-3xl mb-2">🧾</div>
+            <p class="text-xs font-semibold text-slate-500">這個分類或專案目前還沒有記帳資料</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = filtered.map(exp => {
+        const catObj = CATEGORIES.find(c => c.id === exp.category) || { icon: '📦' };
+        const isBiz = exp.type === 'business';
+        const isDomestic = (exp.region === 'domestic') || (exp.currency === 'TWD');
+        const origStr = exp.currency === 'TWD'
+          ? `NT$ ${exp.amount.toLocaleString()}`
+          : `${sym} ${exp.amount.toLocaleString()}`;
+        const twdStr = `NT$ ${exp.twdAmount.toLocaleString()}`;
+
+        const primaryPrice = displayCurrency === 'TWD' ? twdStr : origStr;
+        const secondaryPrice = displayCurrency === 'TWD'
+          ? (isDomestic ? '🇹🇼 國內台幣' : `${origStr} (匯率 ${exp.rate})`)
+          : `約 ${twdStr}`;
+
+        let splitDesc = '';
+        if (isBiz) {
+          splitDesc = exp.payer === '我' ? '由我統一報帳' : `⚠️ ${exp.payer}先墊付 (由我報帳)`;
+        } else {
+          const splitPeople = Object.keys(exp.splits || {});
+          splitDesc = `${exp.payer}先付 · ${splitPeople.join('、')}分攤`;
+        }
+
+        const projectBadge = exp.project
+          ? `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-indigo-50 text-indigo-700 border border-indigo-200/70">📁 ${escapeHtml(exp.project)}</span>`
+          : '';
+
+        const regionBadge = isDomestic
+          ? `<span class="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700">🇹🇼 國內</span>`
+          : `<span class="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-amber-50 text-amber-700">✈️ 國外</span>`;
+
+        return `
+          <div class="bg-white rounded-2xl p-3.5 card-shadow border border-slate-200/60 flex items-start justify-between gap-3">
+            <div class="flex items-start gap-3 min-w-0">
+              <div class="w-10 h-10 rounded-xl ${isBiz ? 'bg-blue-50 text-blue-600' : 'bg-teal-50 text-teal-600'} flex items-center justify-center text-lg shrink-0">
+                ${catObj.icon}
+              </div>
+              <div class="min-w-0">
+                <div class="flex items-center gap-1.5 flex-wrap">
+                  <span class="text-[10px] font-bold px-1.5 py-0.5 rounded ${isBiz ? 'bg-blue-100 text-blue-700' : 'bg-teal-100 text-teal-700'}">
+                    ${isBiz ? '🏢 出差' : '🧳 個人'}
+                  </span>
+                  ${regionBadge}
+                  ${projectBadge}
+                  ${isBiz && exp.hasReceipt ? `<span class="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-slate-100 text-slate-600">🧾 已拿收據</span>` : ''}
+                  <span class="text-[11px] text-slate-400">${exp.date}</span>
+                </div>
+                <h3 class="text-sm font-bold text-slate-800 truncate mt-1">${escapeHtml(exp.title)}</h3>
+                <p class="text-[11px] text-slate-500 mt-0.5">${splitDesc}</p>
+                ${exp.note ? `<p class="text-[11px] text-slate-400 mt-0.5 truncate">📝 ${escapeHtml(exp.note)}</p>` : ''}
+              </div>
+            </div>
+
+            <div class="text-right shrink-0 flex flex-col items-end justify-between self-stretch">
+              <div>
+                <div class="text-sm font-bold text-slate-800">${primaryPrice}</div>
+                <div class="text-[10px] text-slate-400">${secondaryPrice}</div>
+              </div>
+              <div class="flex items-center gap-1 mt-2">
+                <button onclick="editExpense('${exp.id}')" class="p-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-600 text-xs transition" title="編輯">✏️</button>
+                <button onclick="deleteExpense('${exp.id}')" class="p-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-600 text-xs transition" title="刪除">🗑️</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // ==========================================
+    // 8. Settings Modal & Data Management
+    // ==========================================
+    function openSettingsModal() {
+      document.getElementById('set-foreign-currency').value = appState.settings.foreignCurrency;
+      document.getElementById('set-cash-rate').value = appState.settings.cashRate;
+      document.getElementById('set-card-fee').value = appState.settings.cardFeePercent;
+      document.getElementById('set-gemini-key').value = appState.settings.geminiApiKey || '';
+      renderSettingsProjects();
+      renderSettingsCompanions();
+      document.getElementById('settings-modal').classList.remove('hidden');
+    }
+
+    function closeSettingsModal() {
+      document.getElementById('settings-modal').classList.add('hidden');
+    }
+
+    function renderSettingsProjects() {
+      const container = document.getElementById('settings-projects-list');
+      const list = appState.settings.projects || appState.settings.defaultProjects || [];
+      container.innerHTML = list.map(proj => `
+        <span class="inline-flex items-center gap-1.5 bg-blue-50 text-blue-800 border border-blue-200/70 text-xs font-semibold px-3 py-1.5 rounded-xl">
+          <span>📁 ${escapeHtml(proj)}</span>
+          <button type="button" onclick="removeDefaultProject('${escapeHtml(proj).replace(/'/g, "\\'")}')" class="text-blue-400 hover:text-rose-600 font-bold">×</button>
+        </span>
+      `).join('');
+    }
+
+    function addDefaultProject() {
+      const input = document.getElementById('new-project-name');
+      const name = input.value.trim();
+      if (!name) return;
+      const currentList = Array.isArray(appState.settings.projects)
+        ? appState.settings.projects
+        : (appState.settings.defaultProjects || []);
+      if (currentList.includes(name)) {
+        showToast('這個專案已經在清單中囉', 'warning');
+        return;
+      }
+      const nextList = [...currentList, name];
+      appState.settings.projects = nextList;
+      appState.settings.defaultProjects = [...nextList];
+      input.value = '';
+      renderSettingsProjects();
+    }
+
+    function removeDefaultProject(name) {
+      const currentList = Array.isArray(appState.settings.projects)
+        ? appState.settings.projects
+        : (appState.settings.defaultProjects || []);
+      const nextList = currentList.filter(p => p !== name);
+      appState.settings.projects = nextList;
+      appState.settings.defaultProjects = [...nextList];
+      renderSettingsProjects();
+    }
+
+    function renderSettingsCompanions() {
+      const container = document.getElementById('settings-companions-list');
+      container.innerHTML = appState.settings.companions.map(person => `
+        <span class="inline-flex items-center gap-1.5 bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1.5 rounded-xl">
+          <span>${person}</span>
+          ${person !== '我' ? `<button type="button" onclick="removeCompanion('${person}')" class="text-slate-400 hover:text-rose-600 font-bold">×</button>` : ''}
+        </span>
+      `).join('');
+    }
+
+    function addCompanion() {
+      const input = document.getElementById('new-companion-name');
+      const name = input.value.trim();
+      if (!name) return;
+      if (appState.settings.companions.includes(name)) {
+        showToast('這個名字已經在名單中囉', 'warning');
+        return;
+      }
+      appState.settings.companions.push(name);
+      input.value = '';
+      renderSettingsCompanions();
+    }
+
+    function removeCompanion(name) {
+      appState.settings.companions = appState.settings.companions.filter(p => p !== name);
+      renderSettingsCompanions();
+    }
+
+    function saveSettings() {
+      appState.settings.foreignCurrency = document.getElementById('set-foreign-currency').value;
+      appState.settings.cashRate = parseFloat(document.getElementById('set-cash-rate').value) || 0.215;
+      appState.settings.cardFeePercent = parseFloat(document.getElementById('set-card-fee').value) || 1.5;
+      appState.settings.geminiApiKey = document.getElementById('set-gemini-key').value.trim();
+
+      saveState();
+      updateCurrencyLabels();
+      renderProjectQuickPills();
+      renderPayerAndParticipants();
+      if (formState.region === 'overseas') fetchHistoricalRate(false);
+      renderAll();
+      closeSettingsModal();
+      showToast('✅ 設定已儲存');
+    }
+
+    function exportCSV() {
+      const curr = appState.settings.foreignCurrency;
+      const headers = ['日期', '國內/國外', '性質', '專案名稱', '項目名稱', '分類', `原幣金額(${curr}/TWD)`, '幣別', '付款方式', '匯率', '含手續費%', '折合台幣(TWD)', '先付款人', '分攤明細', '已拿收據', '備註'];
+      const rows = appState.expenses.map(e => {
+        const splitText = Object.entries(e.splits || {}).map(([k, v]) => `${k}:${Math.round(v)}`).join(' / ');
+        const isDom = (e.region === 'domestic') || (e.currency === 'TWD');
+        return [
+          e.date,
+          isDom ? '國內' : '國外',
+          e.type === 'business' ? '出差公費' : '個人旅遊',
+          `"${(e.project || '').replace(/"/g, '""')}"`,
+          `"${(e.title || '').replace(/"/g, '""')}"`,
+          e.category,
+          e.amount,
+          e.currency === 'TWD' ? 'TWD' : curr,
+          e.paymentMethod === 'card' ? '信用卡' : '現金',
+          e.rate,
+          e.feePercent,
+          e.twdAmount,
+          e.payer,
+          `"${splitText}"`,
+          e.hasReceipt ? '是' : '否',
+          `"${(e.note || '').replace(/"/g, '""')}"`
+        ].join(',');
+      });
+
+      const csvContent = '\uFEFF' + [headers.join(','), ...rows].join('\n');
+      const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `旅費公私分帳報表_${getTodayStr()}.csv`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('📥 已匯出 Excel (CSV) 報表');
+    }
+
+    function exportJSON() {
+      const blob = new Blob([JSON.stringify(appState, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `旅費記帳備份_${getTodayStr()}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('💾 已下載 JSON 備份檔');
+    }
+
+    function importJSON(event) {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = e => {
+        try {
+          const parsed = JSON.parse(e.target.result);
+          if (parsed && Array.isArray(parsed.expenses)) {
+            const mergedSettings = {
+              ...appState.settings,
+              ...(parsed.settings || {})
+            };
+            const importedProjects = Array.isArray(mergedSettings.projects) && mergedSettings.projects.length > 0
+              ? mergedSettings.projects
+              : (Array.isArray(mergedSettings.defaultProjects) && mergedSettings.defaultProjects.length > 0
+                  ? mergedSettings.defaultProjects
+                  : [...DEFAULT_PROJECTS]);
+            mergedSettings.projects = Array.from(new Set([...DEFAULT_PROJECTS, ...importedProjects]));
+            mergedSettings.defaultProjects = [...mergedSettings.projects];
+            appState = {
+              ...appState,
+              ...parsed,
+              settings: mergedSettings,
+              expenses: parsed.expenses.map(exp => ({
+                ...exp,
+                region: exp.region || (exp.currency === 'TWD' ? 'domestic' : 'overseas'),
+                project: exp.project || ''
+              }))
+            };
+            saveState();
+            updateCurrencyLabels();
+            renderPayerAndParticipants();
+            renderAll();
+            closeSettingsModal();
+            showToast('✅ 備份資料已成功還原！');
+          } else {
+            throw new Error('格式不符');
+          }
+        } catch (err) {
+          showToast('還原失敗：無效的備份檔案', 'error');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function clearAllData(isDemoOnly) {
+      appState.expenses = [];
+      appState.isDemoData = false;
+      saveState();
+      renderAll();
+      closeSettingsModal();
+      showToast(isDemoOnly ? '✨ 已清空範例資料，可以開始記帳囉！' : '🗑️ 已清空所有資料');
+    }
+
+    // ==========================================
+    // 9. Utilities (Toast & XSS Escape)
+    // ==========================================
+    function showToast(message, type = 'info') {
+      const container = document.getElementById('toast-container');
+      const el = document.createElement('div');
+      const bgMap = {
+        info: 'bg-slate-800 text-white',
+        warning: 'bg-amber-600 text-white',
+        error: 'bg-rose-600 text-white'
+      };
+      el.className = `${bgMap[type] || bgMap.info} text-xs font-semibold px-4 py-2.5 rounded-2xl shadow-lg text-center transition-all duration-300 opacity-0 translate-y-[-8px]`;
+      el.textContent = message;
+      container.appendChild(el);
+
+      requestAnimationFrame(() => {
+        el.classList.remove('opacity-0', 'translate-y-[-8px]');
+      });
+
+      setTimeout(() => {
+        el.classList.add('opacity-0', 'translate-y-[-8px]');
+        setTimeout(() => el.remove(), 300);
+      }, 2800);
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+  </script>
+
+</body></html>
